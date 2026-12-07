@@ -1,6 +1,6 @@
 {
-  "version": "1.0.777",
-  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.777/DRStone.zip",
-  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.777/NewEraCAD.zip",
-  "notes": "Layout 3D: right-click > Detach lets a folded piece (lam, apron, splash) move by itself; it stays where it was and the top no longer comes along. Attach back folds it on again."
+  "version": "1.0.780",
+  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.780/DRStone.zip",
+  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.780/NewEraCAD.zip",
+  "notes": "Select continuous: where three or more lines meet (like a scribe line where the front line starts), it now follows the way that reaches the line you click, instead of saying it can't be reached."
 }
