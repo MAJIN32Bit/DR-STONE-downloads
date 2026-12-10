@@ -1,6 +1,6 @@
 {
-  "version": "1.0.787",
-  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.787/DRStone.zip",
-  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.787/NewEraCAD.zip",
-  "notes": "Take off: choose how seams come in from CAD: use the seams already drawn in CAD (green), or auto create seams (the top comes in whole). On the Take off window's left side, and in CAD right-click > Send to take off."
+  "version": "1.0.789",
+  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.789/DRStone.zip",
+  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.789/NewEraCAD.zip",
+  "notes": "Take off: you nest by hand now. Sent pieces wait under the slabs, + Add slab / Remove unused, Rotate (R), box select, Align by points (A), Import from CAD, aprons and splashes come in their gap off the top's line, and each save writes a nest log to Dropbox for training."
 }
