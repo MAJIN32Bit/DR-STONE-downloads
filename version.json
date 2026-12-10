@@ -1,6 +1,6 @@
 {
-  "version": "1.0.782",
-  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.782/DRStone.zip",
-  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.782/NewEraCAD.zip",
-  "notes": "View PDF: Turn buttons turn the page shown (↺ ↻) or every page (All ↺ / All ↻) a quarter turn. A PDF opens turned the way you left it, and saved pages keep their turn in the drawing (Ctrl+Z undoes it). The PDF file itself is never changed."
+  "version": "1.0.783",
+  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.783/DRStone.zip",
+  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.783/NewEraCAD.zip",
+  "notes": "New: Take off. The 'Take off' button beside Pages related to this drawing opens a window where you add materials (name and slab size). In CAD select pieces, right-click > Send to take off > material: they nest on that material's slabs with seams where a piece is too big, aprons/splashes stay on their top's slab. Remove seams / Draw seam, Lock or drag a piece, Measure, and save it as a take off file to add more drawings later."
 }
