@@ -1,6 +1,6 @@
 {
-  "version": "1.0.791",
-  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.791/DRStone.zip",
-  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.791/NewEraCAD.zip",
-  "notes": "Take off: a top's aprons and splashes stay next to it as drawn (they were spreading out)."
+  "version": "1.0.792",
+  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.792/DRStone.zip",
+  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.792/NewEraCAD.zip",
+  "notes": "Take off: imported pieces show together as drawn, Import from CAD goes straight to the open space (no material question; drag onto a slab to pick the material), no seam tools (seams come from CAD)."
 }
