@@ -1,6 +1,6 @@
 {
-  "version": "1.0.785",
-  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.785/DRStone.zip",
-  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.785/NewEraCAD.zip",
-  "notes": "Take off: click a piece, right-click > Rename… (or press F2) to rename it."
+  "version": "1.0.787",
+  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.787/DRStone.zip",
+  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.787/NewEraCAD.zip",
+  "notes": "Take off: choose how seams come in from CAD: use the seams already drawn in CAD (green), or auto create seams (the top comes in whole). On the Take off window's left side, and in CAD right-click > Send to take off."
 }
