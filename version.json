@@ -1,6 +1,6 @@
 {
-  "version": "1.0.783",
-  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.783/DRStone.zip",
-  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.783/NewEraCAD.zip",
-  "notes": "New: Take off. The 'Take off' button beside Pages related to this drawing opens a window where you add materials (name and slab size). In CAD select pieces, right-click > Send to take off > material: they nest on that material's slabs with seams where a piece is too big, aprons/splashes stay on their top's slab. Remove seams / Draw seam, Lock or drag a piece, Measure, and save it as a take off file to add more drawings later."
+  "version": "1.0.784",
+  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.784/DRStone.zip",
+  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.784/NewEraCAD.zip",
+  "notes": "Take off: seams you already drew in CAD (green lines) are kept. Those pieces get no extra auto seam, the seam shows green, and the two sides nest together sharing the cut line."
 }
