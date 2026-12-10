@@ -1,6 +1,6 @@
 {
-  "version": "1.0.793",
-  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.793/DRStone.zip",
-  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.793/NewEraCAD.zip",
-  "notes": "Take off: every piece moves on its own and stays where you put it (on a slab or off); right-click > Group (Ctrl+G) to move pieces together; Snap together (S) with bold lines."
+  "version": "1.0.795",
+  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.795/DRStone.zip",
+  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.795/NewEraCAD.zip",
+  "notes": "Take off: the right-to-left (crossing) selection box shows; lines colored in CAD keep their color."
 }

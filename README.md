@@ -1,11 +1,11 @@
 # New Era CAD downloads
 
-**Newest version: 1.0.793**
+**Newest version: 1.0.795**
 
 - **Install:** [Download NewEraCAD-Setup.exe](https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/latest/download/NewEraCAD-Setup.exe) and run it (no admin password needed). It adds Start menu and desktop shortcuts, and .nec jobs open with a double-click.
 - **Or without installing:** [Download NewEraCAD.zip](https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/latest/download/NewEraCAD.zip), extract it, and double-click New Era CAD.exe.
 
-What's new: Take off: every piece moves on its own and stays where you put it (on a slab or off); right-click > Group (Ctrl+G) to move pieces together; Snap together (S) with bold lines.
+What's new: Take off: the right-to-left (crossing) selection box shows; lines colored in CAD keep their color.
 
 Older versions and their notes: [Releases](https://github.com/MAJIN32Bit/DR-STONE-downloads/releases).
 
