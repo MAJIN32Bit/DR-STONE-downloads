@@ -1,6 +1,6 @@
 {
-  "version": "1.0.781",
-  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.781/DRStone.zip",
-  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.781/NewEraCAD.zip",
-  "notes": "Layout Inventory: a 'Date scanned' button next to the slab count. Click it to switch the list between newest scan first (▼) and oldest first (▲), like File Explorer's date column."
+  "version": "1.0.782",
+  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.782/DRStone.zip",
+  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.782/NewEraCAD.zip",
+  "notes": "View PDF: Turn buttons turn the page shown (↺ ↻) or every page (All ↺ / All ↻) a quarter turn. A PDF opens turned the way you left it, and saved pages keep their turn in the drawing (Ctrl+Z undoes it). The PDF file itself is never changed."
 }
