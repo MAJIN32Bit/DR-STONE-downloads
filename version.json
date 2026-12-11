@@ -1,6 +1,6 @@
 {
-  "version": "1.0.800",
-  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.800/DRStone.zip",
-  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.800/NewEraCAD.zip",
-  "notes": "Take off print: page 1 slab pictures are bigger and show each top's name."
+  "version": "1.0.802",
+  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.802/DRStone.zip",
+  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.802/NewEraCAD.zip",
+  "notes": "Take off: piece names and sizes turn with the piece, like the Layout tab (screen and print)."
 }
