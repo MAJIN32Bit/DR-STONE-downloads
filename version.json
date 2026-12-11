@@ -1,6 +1,6 @@
 {
-  "version": "1.0.797",
-  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.797/DRStone.zip",
-  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.797/NewEraCAD.zip",
-  "notes": "Take off print: slab detail pages are now a checkbox (off by default), so the print is just the summary page unless you tick it."
+  "version": "1.0.799",
+  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.799/DRStone.zip",
+  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.799/NewEraCAD.zip",
+  "notes": "Take off print: Square feet is now a checkbox (off by default)."
 }
