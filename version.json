@@ -1,6 +1,6 @@
 {
-  "version": "1.0.812",
-  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.812/DRStone.zip",
-  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.812/NewEraCAD.zip",
-  "notes": "Print: your settings now stay picked after closing New Era CAD. The printer and its Properties (color, quality, tray) are remembered for CAD, Layout and Take off print, and File > Print also keeps the detail box and info box. Choices are kept even if you close the print window without printing."
+  "version": "1.0.813",
+  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.813/DRStone.zip",
+  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.813/NewEraCAD.zip",
+  "notes": "Layout: piece names sit inside L- and U-shaped pieces (screen, print and 3D)."
 }
