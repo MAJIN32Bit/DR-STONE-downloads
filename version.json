@@ -1,6 +1,6 @@
 {
-  "version": "1.0.809",
-  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.809/DRStone.zip",
-  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.809/NewEraCAD.zip",
-  "notes": "Layout print: when there are notes, a big warning triangle with an arrow points into a heavy box under READ BEFORE CUTTING. Notes print bigger and bold; a line starting with ! prints extra bold with a warning mark."
+  "version": "1.0.810",
+  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.810/DRStone.zip",
+  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.810/NewEraCAD.zip",
+  "notes": "Layout print: when no notes are typed, the Notes heading and box are left off."
 }
