@@ -1,6 +1,6 @@
 {
-  "version": "1.0.807",
-  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.807/DRStone.zip",
-  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.807/NewEraCAD.zip",
-  "notes": "Layout: each layout's 3D is on its own. Taking a piece out of one layout's 3D leaves it in the others."
+  "version": "1.0.808",
+  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.808/DRStone.zip",
+  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.808/NewEraCAD.zip",
+  "notes": "Text: hold Ctrl while dragging a selected text to leave the original where it is and place a copy. The dragged copy shows stippled (dotted) until you let go."
 }
