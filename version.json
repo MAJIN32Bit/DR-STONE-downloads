@@ -1,6 +1,6 @@
 {
-  "version": "1.0.813",
-  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.813/DRStone.zip",
-  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.813/NewEraCAD.zip",
-  "notes": "Layout: piece names sit inside L- and U-shaped pieces (screen, print and 3D)."
+  "version": "1.0.814",
+  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.814/DRStone.zip",
+  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.814/NewEraCAD.zip",
+  "notes": "Export DXF: new tick box Name the file after the selected text (off to start). Select a part's lines and its name text, export, and the save window starts with that name. The text only names the file: it isn't sent to the saw and is unselected after. More than one text selected: it asks you to pick just one."
 }
