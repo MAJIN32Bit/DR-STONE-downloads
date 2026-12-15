@@ -1,6 +1,6 @@
 {
-  "version": "1.0.816",
-  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.816/DRStone.zip",
-  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.816/NewEraCAD.zip",
-  "notes": "Fix: the Layout tab crashed when opened in 1.0.815."
+  "version": "1.0.817",
+  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.817/DRStone.zip",
+  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.817/NewEraCAD.zip",
+  "notes": "Layout: hover a piece's side on the slab side to see its length (like CAD). Zooming with many slabs is much smoother, with the same picture quality."
 }
