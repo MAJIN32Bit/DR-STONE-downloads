@@ -1,6 +1,6 @@
 {
-  "version": "1.0.824",
-  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.824/DRStone.zip",
-  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.824/NewEraCAD.zip",
-  "notes": "Layout tab: File > Recent layouts shows the last 6 layouts you opened or saved, with short folder names (hover for the full path)."
+  "version": "1.0.825",
+  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.825/DRStone.zip",
+  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.825/NewEraCAD.zip",
+  "notes": "File > Recent files shows only your last 6 jobs, each as three folders then the file (like 2026 > 26136 Smith > Kitchen \\ Smith Kitchen.nec). Rest the mouse on one to see the full path."
 }
