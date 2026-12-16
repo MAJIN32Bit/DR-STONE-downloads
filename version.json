@@ -1,6 +1,6 @@
 {
-  "version": "1.0.820",
-  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.820/DRStone.zip",
-  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.820/NewEraCAD.zip",
-  "notes": "Print: click once on a text in the preview (like Kitchen Island) and its words go in the Area box. Nothing else changes. Click and drag still moves the drawing on the sheet."
+  "version": "1.0.821",
+  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.821/DRStone.zip",
+  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.821/NewEraCAD.zip",
+  "notes": "Arrow lock: with Near point, clicking a line stops your locked line exactly where it crosses that line, not level with where you clicked. End point and the other snaps still stop level with the point."
 }
