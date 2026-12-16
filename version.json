@@ -1,6 +1,6 @@
 {
-  "version": "1.0.823",
-  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.823/DRStone.zip",
-  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.823/NewEraCAD.zip",
-  "notes": "Right-click menu is shorter: one Hide item lists the layers to hide, measurement size/bold/ends are inside the Text item, and Select Layer (Shift+click still works), Invert selection and Send to take off are left out of the menu."
+  "version": "1.0.824",
+  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.824/DRStone.zip",
+  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.824/NewEraCAD.zip",
+  "notes": "Layout tab: File > Recent layouts shows the last 6 layouts you opened or saved, with short folder names (hover for the full path)."
 }
