@@ -1,6 +1,6 @@
 {
-  "version": "1.0.822",
-  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.822/DRStone.zip",
-  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.822/NewEraCAD.zip",
-  "notes": "Select color: clicking it now really closes the right-click menu, so you can click a colored line right away."
+  "version": "1.0.823",
+  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.823/DRStone.zip",
+  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.823/NewEraCAD.zip",
+  "notes": "Right-click menu is shorter: one Hide item lists the layers to hide, measurement size/bold/ends are inside the Text item, and Select Layer (Shift+click still works), Invert selection and Send to take off are left out of the menu."
 }
