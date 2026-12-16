@@ -1,6 +1,6 @@
 {
-  "version": "1.0.818",
-  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.818/DRStone.zip",
-  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.818/NewEraCAD.zip",
-  "notes": "Right-click Select color: click it and then click a line to select every line of that color. Rest the mouse on it instead to pick from the list of colors in the drawing."
+  "version": "1.0.819",
+  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.819/DRStone.zip",
+  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.819/NewEraCAD.zip",
+  "notes": "Select color: the colors list now waits until you rest on it for a second, so it doesn't pop up in the way. Clicking Select color closes the whole menu right away so you can click a line."
 }
