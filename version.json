@@ -1,6 +1,6 @@
 {
-  "version": "1.0.819",
-  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.819/DRStone.zip",
-  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.819/NewEraCAD.zip",
-  "notes": "Select color: the colors list now waits until you rest on it for a second, so it doesn't pop up in the way. Clicking Select color closes the whole menu right away so you can click a line."
+  "version": "1.0.820",
+  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.820/DRStone.zip",
+  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.820/NewEraCAD.zip",
+  "notes": "Print: click once on a text in the preview (like Kitchen Island) and its words go in the Area box. Nothing else changes. Click and drag still moves the drawing on the sheet."
 }
