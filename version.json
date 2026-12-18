@@ -1,6 +1,6 @@
 {
-  "version": "1.0.832",
-  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.832/DRStone.zip",
-  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.832/NewEraCAD.zip",
-  "notes": "Layout 3D: bent aprons and curved edges show as one smooth surface, with no lines between the steps."
+  "version": "1.0.833",
+  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.833/DRStone.zip",
+  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.833/NewEraCAD.zip",
+  "notes": "Layout: a top drawn with lines that carry an Apron tag now imports as a top, and its aprons attach and fold in 3D."
 }
