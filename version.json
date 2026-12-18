@@ -1,6 +1,6 @@
 {
-  "version": "1.0.830",
-  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.830/DRStone.zip",
-  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.830/NewEraCAD.zip",
-  "notes": "Arc segments: after clicking an arc, Enter picks up the pieces, a copy of the arc and a note of the numbers; click to place them on the Part's Arc segments layer for reference. Hovering an arc or circle now says Lineal (its length straightened out)."
+  "version": "1.0.831",
+  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.831/DRStone.zip",
+  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.831/NewEraCAD.zip",
+  "notes": "Layout 3D: aprons made off an arc (radius corner or bow) now bend round the arc, even when the arc was redrawn or the apron was moved. Layouts saved before this fix themselves when opened."
 }
