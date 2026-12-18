@@ -1,6 +1,6 @@
 {
-  "version": "1.0.828",
-  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.828/DRStone.zip",
-  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.828/NewEraCAD.zip",
-  "notes": "Rest the mouse on an arc: it now shows its length straightened out and its straight end-to-end distance. Circles show their straightened length, joined outlines their total length."
+  "version": "1.0.829",
+  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.829/DRStone.zip",
+  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.829/NewEraCAD.zip",
+  "notes": "Arc segments starts at 0.8\" thick and 1/16\" deviation."
 }
