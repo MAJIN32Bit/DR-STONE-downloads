@@ -1,6 +1,6 @@
 {
-  "version": "1.0.829",
-  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.829/DRStone.zip",
-  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.829/NewEraCAD.zip",
-  "notes": "Arc segments starts at 0.8\" thick and 1/16\" deviation."
+  "version": "1.0.830",
+  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.830/DRStone.zip",
+  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.830/NewEraCAD.zip",
+  "notes": "Arc segments: after clicking an arc, Enter picks up the pieces, a copy of the arc and a note of the numbers; click to place them on the Part's Arc segments layer for reference. Hovering an arc or circle now says Lineal (its length straightened out)."
 }
