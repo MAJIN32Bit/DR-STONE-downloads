@@ -1,6 +1,6 @@
 {
-  "version": "1.0.825",
-  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.825/DRStone.zip",
-  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.825/NewEraCAD.zip",
-  "notes": "File > Recent files shows only your last 6 jobs, each as three folders then the file (like 2026 > 26136 Smith > Kitchen \\ Smith Kitchen.nec). Rest the mouse on one to see the full path."
+  "version": "1.0.827",
+  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.827/DRStone.zip",
+  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.827/NewEraCAD.zip",
+  "notes": "New tool Arc segments (AS), info only: click an arc to see how many straight mitered apron pieces wrap it, the miter on each end and each piece's length. Type the deviation from the arc you allow, or a number of pieces. Works for outside and inside arcs; nothing is drawn."
 }
