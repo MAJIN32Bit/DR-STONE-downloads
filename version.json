@@ -1,6 +1,6 @@
 {
-  "version": "1.0.835",
-  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.835/DRStone.zip",
-  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.835/NewEraCAD.zip",
-  "notes": "CAD training log: every Save and Export DXF also keeps a copy of the drawing and the steps taken (tools, clicks, typed values, undo) in Dropbox > 1 NEW ERA TEAMSPACE > CAD training, so the app can learn how drawings are made. Drawings and DXFs are unchanged."
+  "version": "1.0.836",
+  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.836/DRStone.zip",
+  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.836/NewEraCAD.zip",
+  "notes": "Layout pieces side: select pieces and press R to turn them 90° (Shift+R turns back); right-click has Turn 90° left/right/180°."
 }
