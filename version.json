@@ -1,6 +1,6 @@
 {
-  "version": "1.0.837",
-  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.837/DRStone.zip",
-  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.837/NewEraCAD.zip",
-  "notes": "Test release to check that updates still arrive after the account move. No changes to the program."
+  "version": "1.0.838",
+  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.838/DRStone.zip",
+  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.838/NewEraCAD.zip",
+  "notes": "Fixes a crash: pressing Undo while Offset or another tool still had lines picked could close the program on the next click. Those tools now drop lines that are gone and always use a line's size as it is now, so an offset, move or mirror copy made right after an undo can't come out at the old size."
 }
