@@ -1,8 +1,9 @@
 {
-  "version": "1.0.843",
-  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.843-beta/NewEraCAD-BetaMode.zip",
-  "notes": "Piece tracker: add jobs to the CAD area, pick the ready pieces off the layout and they go to Ready for saw. Only Admins can add or delete; Users can look, move and check off pieces.",
+  "version": "1.0.844",
+  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.844-beta/NewEraCAD-BetaMode.zip",
+  "notes": "Saw barcodes: the layout prints with a barcode. The sawyer scans their own barcode, then the layout, and picks the whole slab or pieces and the saw. Every splash has its own tick when picking pieces for the saw, aprons can be left out, and Admins can clear the board.",
   "features": [
-    "Piece tracker: the shop floor plan with where every piece is, shared through Dropbox"
+    "Piece tracker: the shop floor plan with where every piece is, shared through Dropbox",
+    "Saw barcodes: the layout prints with a barcode; the sawyer scans their own, then the layout, and picks what is being cut"
   ]
 }
