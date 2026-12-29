@@ -1,9 +1,10 @@
 {
-  "version": "1.0.844",
-  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.844-beta/NewEraCAD-BetaMode.zip",
-  "notes": "Saw barcodes: the layout prints with a barcode. The sawyer scans their own barcode, then the layout, and picks the whole slab or pieces and the saw. Every splash has its own tick when picking pieces for the saw, aprons can be left out, and Admins can clear the board.",
+  "version": "1.0.845",
+  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.845-beta/NewEraCAD-BetaMode.zip",
+  "notes": "Piece tracker: new Cut, CAM and Ready for CNC areas; CAM decides which pieces need CNC and gets told when one moves early; User Barcodes with PINs; one fixed barcode per layout; zoom and names in What are you cutting",
   "features": [
     "Piece tracker: the shop floor plan with where every piece is, shared through Dropbox",
-    "Saw barcodes: the layout prints with a barcode; the sawyer scans their own, then the layout, and picks what is being cut"
+    "Barcodes: each layout and each user has one; scan yours, then the layout, and pick what is being cut or moved",
+    "CAM: decides which cut pieces need CNC; a piece can't be ready to install until it's cleared"
   ]
 }
