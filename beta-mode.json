@@ -1,7 +1,7 @@
 {
-  "version": "1.0.853",
-  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.853-beta/NewEraCAD-BetaMode.zip",
-  "notes": "Piece tracker: user PINs are off for now. Scan your barcode or click your name to sign in",
+  "version": "1.0.855",
+  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.855-beta/NewEraCAD-BetaMode.zip",
+  "notes": "Saw: picking a piece also picks its splashes and aprons on that slab, and a splash on another slab stays to cut until that slab is cut. Layout tab: a saved layout shows its barcode as soon as it's opened",
   "features": [
     "Piece tracker: the shop floor plan with where every piece is, shared through Dropbox",
     "Barcodes: each layout and each user has one; scan yours, then the layout, and pick what is being cut or moved",
