@@ -1,7 +1,7 @@
 {
-  "version": "1.0.842",
-  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.842-beta/NewEraCAD-BetaMode.zip",
-  "notes": "Piece tracker: Ready for saw in the CAD room; the sawyer picks Saw 1, Saw 2, Omag or BBM.",
+  "version": "1.0.843",
+  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.843-beta/NewEraCAD-BetaMode.zip",
+  "notes": "Piece tracker: add jobs to the CAD area, pick the ready pieces off the layout and they go to Ready for saw. Only Admins can add or delete; Users can look, move and check off pieces.",
   "features": [
     "Piece tracker: the shop floor plan with where every piece is, shared through Dropbox"
   ]
