@@ -1,7 +1,7 @@
 {
-  "version": "1.0.851",
-  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.851-beta/NewEraCAD-BetaMode.zip",
-  "notes": "Piece tracker: each user only gets the buttons for their own part. Fab users have a location, set in User Barcodes, and take pieces there. Jobs and groups on the side open and close",
+  "version": "1.0.852",
+  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.852-beta/NewEraCAD-BetaMode.zip",
+  "notes": "Piece tracker: CAM is a list of what needs CAM and the pieces stay where they are. CAM done sends a piece waiting in between areas to Ready for CNC. CAD can do anything an Admin can",
   "features": [
     "Piece tracker: the shop floor plan with where every piece is, shared through Dropbox",
     "Barcodes: each layout and each user has one; scan yours, then the layout, and pick what is being cut or moved",
