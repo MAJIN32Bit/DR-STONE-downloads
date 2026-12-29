@@ -1,7 +1,7 @@
 {
-  "version": "1.0.847",
-  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.847-beta/NewEraCAD-BetaMode.zip",
-  "notes": "Piece tracker: CAD and Installer users; crews Oscar and DJ; installers scan a layout, tick what goes on the truck and pick the crew. Also new today: Ready to fab, a History under every piece, Cut, CAM and Ready for CNC, User Barcodes with PINs, one fixed barcode per layout",
+  "version": "1.0.848",
+  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.848-beta/NewEraCAD-BetaMode.zip",
+  "notes": "Piece tracker: a truck only warns about the splashes of the pieces on it, not the rest of the job group. Loading a piece asks for its splashes and says in red which one is missing",
   "features": [
     "Piece tracker: the shop floor plan with where every piece is, shared through Dropbox",
     "Barcodes: each layout and each user has one; scan yours, then the layout, and pick what is being cut or moved",
