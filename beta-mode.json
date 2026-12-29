@@ -1,7 +1,7 @@
 {
-  "version": "1.0.849",
-  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.849-beta/NewEraCAD-BetaMode.zip",
-  "notes": "Piece tracker: picking pieces for the saw shows the slabs like the Layout tab, with a small photo, the slab number and the name. The same in What are you cutting",
+  "version": "1.0.850",
+  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.850-beta/NewEraCAD-BetaMode.zip",
+  "notes": "Layout tab: saving a layout makes its barcode and shows it above the slabs, ready to scan off the screen with no printing. The print window shows a barcode only once the layout is saved",
   "features": [
     "Piece tracker: the shop floor plan with where every piece is, shared through Dropbox",
     "Barcodes: each layout and each user has one; scan yours, then the layout, and pick what is being cut or moved",
