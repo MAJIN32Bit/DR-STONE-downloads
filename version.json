@@ -1,6 +1,6 @@
 {
-  "version": "1.0.838",
-  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.838/DRStone.zip",
-  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.838/NewEraCAD.zip",
-  "notes": "Fixes a crash: pressing Undo while Offset or another tool still had lines picked could close the program on the next click. Those tools now drop lines that are gone and always use a line's size as it is now, so an offset, move or mirror copy made right after an undo can't come out at the old size."
+  "version": "1.0.839",
+  "zip": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.839/DRStone.zip",
+  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.839/NewEraCAD.zip",
+  "notes": "New: Settings > Beta mode (Admin). It downloads the test version with features still being tried out, and the same menu takes you back to normal. Jobs and settings stay as they are. First thing in it: Piece tracker, the shop floor plan with where every piece is."
 }
