@@ -1,10 +1,11 @@
 {
-  "version": "1.0.864",
-  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.864-beta/NewEraCAD-BetaMode.zip",
-  "notes": "CAD | Layout | 3D | CAM is now on the menu's line. Fillet and Chamfer: aprons and splashes now stop where the rounded or clipped corner starts",
+  "version": "1.0.865",
+  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.865-beta/NewEraCAD-BetaMode.zip",
+  "notes": "Claude can work in the drawing you have open: ask it to read the drawing, move a seam, or add finished measurements. It's off until you turn on Settings > Let Claude work in this drawing (Admin). Every change can be undone, and only you can save.",
   "features": [
     "Piece tracker: the shop floor plan with where every piece is, shared through Dropbox",
     "Barcodes: each layout and each user has one; scan yours, then the layout, and pick what is being cut or moved",
-    "CAM: decides which cut pieces need CNC; a piece can't be ready to install until it's cleared"
+    "CAM: decides which cut pieces need CNC; a piece can't be ready to install until it's cleared",
+    "Claude in the open drawing: ask Claude on this computer to read it, move a seam or add finished measurements (Settings > Let Claude work in this drawing)"
   ]
 }
