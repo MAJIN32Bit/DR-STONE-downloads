@@ -1,7 +1,7 @@
 {
-  "version": "1.0.860",
-  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.860-beta/NewEraCAD-BetaMode.zip",
-  "notes": "Layout tab: zooming in and out is faster on big layouts with many slabs and pieces.",
+  "version": "1.0.864",
+  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.864-beta/NewEraCAD-BetaMode.zip",
+  "notes": "CAD | Layout | 3D | CAM is now on the menu's line. Fillet and Chamfer: aprons and splashes now stop where the rounded or clipped corner starts",
   "features": [
     "Piece tracker: the shop floor plan with where every piece is, shared through Dropbox",
     "Barcodes: each layout and each user has one; scan yours, then the layout, and pick what is being cut or moved",
