@@ -1,11 +1,13 @@
 {
-  "version": "1.0.866",
-  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.866-beta/NewEraCAD-BetaMode.zip",
-  "notes": "Claude in the open drawing has the full tool set: ask it to draw, move, offset, trim, fillet, tag, set layers and colors, use any CAD tool, split a top with 1/8 over, or send pieces to the layout. Every change is one Undo and nothing is saved until you save.",
+  "version": "1.0.867",
+  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.867-beta/NewEraCAD-BetaMode.zip",
+  "notes": "New from Ramiro: the 3D screen, opening SketchUp files in it (2021 or newer), and a shop drawing in CAD's File menu. A job with a 3D model should only be saved in Beta mode: the normal version drops the 3D model when it saves",
   "features": [
     "Piece tracker: the shop floor plan with where every piece is, shared through Dropbox",
     "Barcodes: each layout and each user has one; scan yours, then the layout, and pick what is being cut or moved",
     "CAM: decides which cut pieces need CNC; a piece can't be ready to install until it's cleared",
-    "Claude in the open drawing: ask Claude to draw, edit, use any CAD tool, split a top or send pieces to the layout, each change one Undo (Settings > Let Claude work in this drawing)"
+    "Claude in the open drawing: ask Claude to draw, edit, use any CAD tool, split a top or send pieces to the layout, each change one Undo (Settings > Let Claude work in this drawing)",
+    "3D (from Ramiro): draw rooms, cabinets and stone in 3D, bring pieces in from CAD and send them back, and open SketchUp files (2021 or newer)",
+    "Shop drawing (from Ramiro): one page per top with dimensions, edges and a piece list, from CAD's File menu"
   ]
 }
