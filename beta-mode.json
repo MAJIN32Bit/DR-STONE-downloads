@@ -1,11 +1,11 @@
 {
-  "version": "1.0.865",
-  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.865-beta/NewEraCAD-BetaMode.zip",
-  "notes": "Claude can work in the drawing you have open: ask it to read the drawing, move a seam, or add finished measurements. It's off until you turn on Settings > Let Claude work in this drawing (Admin). Every change can be undone, and only you can save.",
+  "version": "1.0.866",
+  "download": "https://github.com/MAJIN32Bit/DR-STONE-downloads/releases/download/v1.0.866-beta/NewEraCAD-BetaMode.zip",
+  "notes": "Claude in the open drawing has the full tool set: ask it to draw, move, offset, trim, fillet, tag, set layers and colors, use any CAD tool, split a top with 1/8 over, or send pieces to the layout. Every change is one Undo and nothing is saved until you save.",
   "features": [
     "Piece tracker: the shop floor plan with where every piece is, shared through Dropbox",
     "Barcodes: each layout and each user has one; scan yours, then the layout, and pick what is being cut or moved",
     "CAM: decides which cut pieces need CNC; a piece can't be ready to install until it's cleared",
-    "Claude in the open drawing: ask Claude on this computer to read it, move a seam or add finished measurements (Settings > Let Claude work in this drawing)"
+    "Claude in the open drawing: ask Claude to draw, edit, use any CAD tool, split a top or send pieces to the layout, each change one Undo (Settings > Let Claude work in this drawing)"
   ]
 }
